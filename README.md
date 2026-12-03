@@ -17,11 +17,16 @@ The game picks a random number between 1 and 100. Enter guesses when prompted. T
 When you guess correctly, a new round starts automatically.
 
 
- Requirements
+
+Requirements
 
 
 
-- Python 3
+* Python 3
 
 
-Run the Game
+
+Run the Game 
+
+python MyFirstPythonGame.py.
+

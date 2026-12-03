@@ -5,7 +5,11 @@ while True:
     random_sub = random.randint(1, 100)
 
     while True:
-        answer = int(input("Введите число: "))
+        try:
+            answer = int(input("Enter a number between 1 and 100: "))
+        except ValueError:
+            print("You must enter an integer")
+            continue
         attempts += 1
         if answer > random_sub:
             print("Не угадали, берите меньше")
